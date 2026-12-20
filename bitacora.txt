@@ -1,0 +1,3 @@
+Bitacora de Desarrollo - Maria Mercedes Berru
+- v1.0: Estructura base de clases en Java definida.
+- Pendiente: Validar correo institucional y generar resumen por asignatura.
